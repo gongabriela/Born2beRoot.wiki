@@ -18,16 +18,16 @@ And if you think I should change or add anything here, feel free to let me know!
 
 ## 📚 Topics Covered in This Wiki
 
-1. [Virtual Machines](./1. Virtual-Machines)  
-2. [Debian vs Rocky](./2. Debian-vs-Rocky)  
-3. [RAM Memory and HDD](./3. RAM-Memory-and-HDD)  
-4. [Disk Partitioning](./4. Disk-Partitioning)  
-5. [Sudo](./5. Sudo)  
-6. [Password Policy and User Groups](./6. Password-Policy-and-User-Groups)  
-7. [SSH Service](./7. SSH-Service)  
-8. [UFW Firewall](./8. UFW-Firewall)  
-9. [The Shell Script](./9. The-Shell-Script)  
-10. [Cronjob](./10. Cronjob)  
+1. [Virtual Machines](./1.-Virtual-Machines)  
+2. [Debian vs Rocky](./2.-Debian-vs-Rocky)  
+3. [RAM Memory and HDD](./3.-RAM-Memory-and-HDD)  
+4. [Disk Partitioning](./4.-Disk-Partitioning)  
+5. [Sudo](./5.-Sudo)  
+6. [Password Policy and User Groups](./6.-Password-Policy-and-User-Groups)  
+7. [SSH Service](./7.-SSH-Service)  
+8. [UFW Firewall](./8.-UFW-Firewall)  
+9. [The Shell Script](./9.-The-Shell-Script)  
+10. [Cronjob](./10.-Cronjob)  
 
 ---
 
